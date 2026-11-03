@@ -1,6 +1,8 @@
 # Ranked-Risk PPO Model
 
-This is the research core of the project. It is a **month-level reinforcement-learning model** that scores every asset in the Egyptian market by risk. Those scores are used to build investor-suitable low-, medium- and high-risk universes before any weights are allocated.
+This is the research core of the project and the part the thesis builds: **stage 2 of 3, asset-universe selection**. The full pipeline, which adds risk-tolerance profiling and weight optimization, is in [`../portfolio-simulator`](../portfolio-simulator).
+
+It is a **month-level reinforcement-learning model** that scores every asset in the Egyptian market by risk. Those scores are used to build investor-suitable low-, medium- and high-risk universes before any weights are allocated.
 
 ![Predicted vs realized risk rank](outputs/best_model/test_visualizations/test_rank_alignment.png)
 

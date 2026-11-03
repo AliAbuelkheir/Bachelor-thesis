@@ -4,6 +4,8 @@ Robin is the web front end for the whole pipeline. You pick a start month, a win
 
 ![Portfolio diagnostics](../docs/screenshots/simulator-report.png)
 
+> **This is where the full pipeline lives.** The thesis built stage 2, asset-universe selection, in [`../risk`](../risk). This simulator joins it with stage 1 (the risk-tolerance questionnaire classifier) and stage 3 (the PPO weight optimizer). Those two stages aren't part of the thesis and are bundled as external artifacts under `model-artifacts/`.
+
 ## What it does
 
 - **Two entry paths:**
