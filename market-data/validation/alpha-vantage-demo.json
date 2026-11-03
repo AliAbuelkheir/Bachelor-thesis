@@ -1,0 +1,143 @@
+{
+  "tested_at_utc": "2026-09-28T12:47:38.963490+00:00",
+  "credential": "public demo key",
+  "cases": [
+    {
+      "case": "daily_control",
+      "query": {
+        "function": "TIME_SERIES_DAILY",
+        "symbol": "IBM"
+      },
+      "http_status": 200,
+      "response_keys": [
+        "Meta Data",
+        "Time Series (Daily)"
+      ],
+      "outcome": "daily_prices_returned",
+      "metadata": {
+        "1. Information": "Daily Prices (open, high, low, close) and Volumes",
+        "2. Symbol": "IBM",
+        "3. Last Refreshed": "2026-09-25",
+        "4. Output Size": "Compact",
+        "5. Time Zone": "US/Eastern"
+      },
+      "rows": 100,
+      "earliest": "2026-05-05",
+      "latest": "2026-09-25"
+    },
+    {
+      "case": "search_control",
+      "query": {
+        "function": "SYMBOL_SEARCH",
+        "keywords": "tesco"
+      },
+      "http_status": 200,
+      "response_keys": [
+        "bestMatches"
+      ],
+      "outcome": "search_results_returned",
+      "matches": [
+        {
+          "1. symbol": "TSCO.LON",
+          "2. name": "Tesco PLC",
+          "3. type": "Equity",
+          "4. region": "United Kingdom",
+          "5. marketOpen": "08:00",
+          "6. marketClose": "16:30",
+          "7. timezone": "UTC+01",
+          "8. currency": "GBX",
+          "9. matchScore": "0.7273"
+        },
+        {
+          "1. symbol": "TSCDF",
+          "2. name": "Tesco plc",
+          "3. type": "Equity",
+          "4. region": "United States",
+          "5. marketOpen": "09:30",
+          "6. marketClose": "16:00",
+          "7. timezone": "UTC-04",
+          "8. currency": "USD",
+          "9. matchScore": "0.7143"
+        },
+        {
+          "1. symbol": "TSCDY",
+          "2. name": "Tesco plc",
+          "3. type": "Equity",
+          "4. region": "United States",
+          "5. marketOpen": "09:30",
+          "6. marketClose": "16:00",
+          "7. timezone": "UTC-04",
+          "8. currency": "USD",
+          "9. matchScore": "0.7143"
+        },
+        {
+          "1. symbol": "TCO2.FRK",
+          "2. name": "TESCO PLC ADR/1 LS-05",
+          "3. type": "Equity",
+          "4. region": "Frankfurt",
+          "5. marketOpen": "08:00",
+          "6. marketClose": "20:00",
+          "7. timezone": "UTC+02",
+          "8. currency": "EUR",
+          "9. matchScore": "0.5455"
+        },
+        {
+          "1. symbol": "TCO0.FRK",
+          "2. name": "TESCO PLC LS-0633333",
+          "3. type": "Equity",
+          "4. region": "Frankfurt",
+          "5. marketOpen": "08:00",
+          "6. marketClose": "20:00",
+          "7. timezone": "UTC+02",
+          "8. currency": "EUR",
+          "9. matchScore": "0.5455"
+        }
+      ]
+    },
+    {
+      "case": "egx_company_search",
+      "query": {
+        "function": "SYMBOL_SEARCH",
+        "keywords": "Commercial International Bank"
+      },
+      "http_status": 200,
+      "response_keys": [
+        "Information"
+      ],
+      "outcome": "provider_message",
+      "response": {
+        "Information": "The **demo** API key is for demo purposes only. Please claim your free API key at (https://www.alphavantage.co/support/#api-key) to explore our full API offerings. It takes fewer than 20 seconds."
+      }
+    },
+    {
+      "case": "egx_stock_daily",
+      "query": {
+        "function": "TIME_SERIES_DAILY",
+        "symbol": "COMI.CA"
+      },
+      "http_status": 200,
+      "response_keys": [
+        "Information"
+      ],
+      "outcome": "provider_message",
+      "response": {
+        "Information": "The **demo** API key is for demo purposes only. Please claim your free API key at (https://www.alphavantage.co/support/#api-key) to explore our full API offerings. It takes fewer than 20 seconds."
+      }
+    },
+    {
+      "case": "egx_etf_daily",
+      "query": {
+        "function": "TIME_SERIES_DAILY",
+        "symbol": "EGX30ETF.CA"
+      },
+      "http_status": 200,
+      "response_keys": [
+        "Information"
+      ],
+      "outcome": "provider_message",
+      "response": {
+        "Information": "The **demo** API key is for demo purposes only. Please claim your free API key at (https://www.alphavantage.co/support/#api-key) to explore our full API offerings. It takes fewer than 20 seconds."
+      }
+    }
+  ]
+}

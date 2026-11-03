@@ -1,0 +1,102 @@
+[
+  {
+    "symbol": "POUL.CA",
+    "meta": {
+      "symbol": "POUL.CA",
+      "currency": "EGP",
+      "exchangeName": "CAI",
+      "instrumentType": "MUTUALFUND",
+      "longName": "Cairo Poultry Company S.A.E.",
+      "shortName": "POUL.CA,0P0000CA7G,3581690",
+      "regularMarketTime": 1721764800
+    },
+    "latest_rows": [
+      {
+        "date": "2026-09-23",
+        "open": "38.20000076293945",
+        "high": "38.20000076293945",
+        "low": "38.20000076293945",
+        "close": "38.20000076293945",
+        "volume": 0
+      },
+      {
+        "date": "2026-09-24",
+        "open": "38.20000076293945",
+        "high": "38.20000076293945",
+        "low": "38.20000076293945",
+        "close": "38.20000076293945",
+        "volume": 0
+      },
+      {
+        "date": "2026-09-27",
+        "open": "38.20000076293945",
+        "high": "38.20000076293945",
+        "low": "38.20000076293945",
+        "close": "38.20000076293945",
+        "volume": 0
+      }
+    ],
+    "last_nonzero_volume_row": {
+      "date": "2026-09-21",
+      "open": "38.720001220703125",
+      "high": "40.79999923706055",
+      "low": "38.20000076293945",
+      "close": "38.20000076293945",
+      "volume": 1488317
+    },
+    "same_price_zero_volume_tail": {
+      "rows": 4,
+      "starts": "2026-09-22"
+    }
+  },
+  {
+    "symbol": "ORAS.CA",
+    "meta": {
+      "symbol": "ORAS.CA",
+      "currency": "EGP",
+      "exchangeName": "CAI",
+      "instrumentType": "MUTUALFUND",
+      "longName": "Orascom Construction PLC",
+      "shortName": "ORAS.CA,0P0001N2JF,0",
+      "regularMarketTime": 1721764800
+    },
+    "latest_rows": [
+      {
+        "date": "2026-09-23",
+        "open": "71.05000305175781",
+        "high": "71.05000305175781",
+        "low": "71.05000305175781",
+        "close": "71.05000305175781",
+        "volume": 0
+      },
+      {
+        "date": "2026-09-24",
+        "open": "71.05000305175781",
+        "high": "71.05000305175781",
+        "low": "71.05000305175781",
+        "close": "71.05000305175781",
+        "volume": 0
+      },
+      {
+        "date": "2026-09-27",
+        "open": "71.05000305175781",
+        "high": "71.05000305175781",
+        "low": "71.05000305175781",
+        "close": "71.05000305175781",
+        "volume": 0
+      }
+    ],
+    "last_nonzero_volume_row": {
+      "date": "2021-10-17",
+      "open": "70.01000213623047",
+      "high": "71.88999938964844",
+      "low": "70.01000213623047",
+      "close": "71.05000305175781",
+      "volume": 23554
+    },
+    "same_price_zero_volume_tail": {
+      "rows": 85,
+      "starts": "2026-06-01"
+    }
+  }
+]

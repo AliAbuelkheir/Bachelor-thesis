@@ -1,0 +1,23 @@
+{
+  "observed_on": "2026-09-28",
+  "symbol": "COMI.CA",
+  "isin": "EGS60121C018",
+  "yahoo_page": "https://finance.yahoo.com/quote/COMI.CA/history/",
+  "egx_endpoint": "https://beta.egx.com.eg/api/bff/egx/price-volume-points",
+  "yahoo_split_event_verified": {"date": "2025-12-17", "splitRatio": "11:10", "numerator": "11.0", "denominator": "10.0"},
+  "method": "Live calls through each adapter, plus Yahoo browser history and persisted database queries. Null Yahoo values were rejected by OHLC validation.",
+  "columns": ["date", "yahoo_close", "egx_close", "stored_source"],
+  "rows": [
+    ["2025-12-07", "116.19999694824219", "116.2", "yahoo"],
+    ["2025-12-08", null, "117.8", "egx"],
+    ["2025-12-09", "106.69999694824219", "117.37", "yahoo"],
+    ["2025-12-10", "106.01818084716797", "116.62", "yahoo"],
+    ["2025-12-11", "106.1727294921875", "116.79", "yahoo"],
+    ["2025-12-14", "105.90908813476562", "116.5", "yahoo"],
+    ["2025-12-15", null, "118.1", "egx"],
+    ["2025-12-16", "106.81818389892578", "117.5", "yahoo"],
+    ["2025-12-17", "103.80000305175781", "103.8", "yahoo"],
+    ["2025-12-18", "101.02999877929688", "101.03", "yahoo"]
+  ],
+  "december_9_return_percent": {"mixed_database_series": "-9.4227504", "official_egx_series": "-0.3650255"}
+}

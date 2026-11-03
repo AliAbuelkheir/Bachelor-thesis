@@ -5,7 +5,7 @@ import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parents[2]
-PREDICTIONS = ROOT / "ranked-risk-model" / "outputs" / "best_model" / "ranked_predictions.csv"
+PREDICTIONS = ROOT / "risk" / "outputs" / "best_model" / "ranked_predictions.csv"
 OUTPUT_DIR = ROOT / "defense" / "assets"
 
 NAVY = "#0C171F"

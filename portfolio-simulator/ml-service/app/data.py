@@ -13,7 +13,7 @@ REPO_ROOT = artifact_root()
 PPO_ROOT = (
     REPO_ROOT / "model-artifacts" / "ranked-risk-model"
     if (REPO_ROOT / "model-artifacts").exists()
-    else REPO_ROOT / "ranked-risk-model"
+    else REPO_ROOT / "risk"
 )
 BEST_MODEL_DIR = PPO_ROOT / "outputs" / "best_model"
 PREDICTIONS_PATH = BEST_MODEL_DIR / "ranked_predictions.csv"

@@ -1,0 +1,2337 @@
+{
+  "observed_at": "2026-09-28T14:15:32.064644+03:00",
+  "source": "https://beta.egx.com.eg/api/bff/egx/stock-info",
+  "rows": [
+    {
+      "isin": "EGS697S1C015",
+      "reuters": "ACAP.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "8.22",
+      "lastvol": 498652,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30211C014",
+      "reuters": "AJWA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "179.96",
+      "lastvol": 92116,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C6P1C019",
+      "reuters": "ANCC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-04-08T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS220N1C016",
+      "reuters": "NBCC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-08-26T00:00:00",
+      "lastcp": 5,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS32331C018",
+      "reuters": "APSW.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "8.19",
+      "lastvol": 31533,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS10001C013",
+      "reuters": "ASCM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "58.61",
+      "lastvol": 147971,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38191C010",
+      "reuters": "ABUK.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "87.63",
+      "lastvol": 529865,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60111C019",
+      "reuters": "ADIB.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "51.9",
+      "lastvol": 1159455,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS7D5P1C019",
+      "reuters": "ACTF.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.63",
+      "lastvol": 35022379,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60101C010",
+      "reuters": "SAUD.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "22.34",
+      "lastvol": 746188,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS02291C010",
+      "reuters": "KRDI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.405",
+      "lastvol": 70260271,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS676N1C015",
+      "reuters": "ATLC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "5.82",
+      "lastvol": 1674054,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3E2F1C011",
+      "reuters": "ACFR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-04-08T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS42111C012",
+      "reuters": "ALCN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "32.05",
+      "lastvol": 497846,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30471C014",
+      "reuters": "AFMC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "140.64",
+      "lastvol": 60758,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS66DU1C015",
+      "reuters": "ALXD.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-08-26T00:00:00",
+      "lastcp": 5,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS380P1C010",
+      "reuters": "AMOC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "12.9",
+      "lastvol": 4466306,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS72081C010",
+      "reuters": "AMES.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "45.03",
+      "lastvol": 1217270,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38341C011",
+      "reuters": "AXPH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1600.79",
+      "lastvol": 5043,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS32041C013",
+      "reuters": "SPIN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "15.8",
+      "lastvol": 673254,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS675S1C011",
+      "reuters": "AMER.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "4.85",
+      "lastvol": 4165620,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3D031C018",
+      "reuters": "ALUM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "22.84",
+      "lastvol": 217332,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS72AQ1C016",
+      "reuters": "ACAMD.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.87",
+      "lastvol": 40003910,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS32221C011",
+      "reuters": "ACGC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "13.81",
+      "lastvol": 641645,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS694A1C018",
+      "reuters": "ARAB.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.214",
+      "lastvol": 206419879,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS67221C019",
+      "reuters": "AMIA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "18.65",
+      "lastvol": 1329847,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38321C013",
+      "reuters": "ADCI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "275.04",
+      "lastvol": 6990,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65011C016",
+      "reuters": "RREI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "3.93",
+      "lastvol": 882498,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS21351C019",
+      "reuters": "AIHC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.662",
+      "lastvol": 25121511,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65R01C015",
+      "reuters": "AIDC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.656",
+      "lastvol": 18950316,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C0O1C016",
+      "reuters": "ARCC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "63.31",
+      "lastvol": 692575,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30031C016",
+      "reuters": "DOMT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "24.92",
+      "lastvol": 239709,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3E1E1C013",
+      "reuters": "AMII.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "13.64",
+      "lastvol": 1665751,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS691L1C018",
+      "reuters": "ASPI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.364",
+      "lastvol": 60917487,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS071L1C018",
+      "reuters": "AIFI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.14",
+      "lastvol": 4672043,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS691T1C010",
+      "reuters": "BINV.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "56.07",
+      "lastvol": 75143,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS600K1C019",
+      "reuters": "BQDC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2022-04-28T00:00:00",
+      "lastcp": 2,
+      "lastvol": 1124999956,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS691G1C015",
+      "reuters": "BTFH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.72",
+      "lastvol": 27601623,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS656M1C010",
+      "reuters": "BONY.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 4,
+      "lastvol": 8133249,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS691D1C018",
+      "reuters": "CICH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "11.85",
+      "lastvol": 193721,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS72201C014",
+      "reuters": "CAED.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "113.58",
+      "lastvol": 26436,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65541C012",
+      "reuters": "CIRA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "39.07",
+      "lastvol": 483849,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30581C010",
+      "reuters": "COSG.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.6",
+      "lastvol": 8280650,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38391C016",
+      "reuters": "CPCI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "560.05",
+      "lastvol": 6576,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS02051C018",
+      "reuters": "POUL.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "9.53",
+      "lastvol": 15368162,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS44031C010",
+      "reuters": "CSAG.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "36.29",
+      "lastvol": 120432,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS698X1C017",
+      "reuters": "CPME.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 35,
+      "lastvol": 1,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C111C019",
+      "reuters": "PRCL.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "28.38",
+      "lastvol": 485282,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38361C019",
+      "reuters": "SIDC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-05-19T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS729J1C018",
+      "reuters": "CLHO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "15.18",
+      "lastvol": 1077424,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60121C018",
+      "reuters": "COMI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "128.74",
+      "lastvol": 1116302,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS672I2C014",
+      "reuters": "CFGH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.115",
+      "lastvol": 17846,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS738I1C018",
+      "reuters": "CNFN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "4.1",
+      "lastvol": 1685882,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65511C015",
+      "reuters": "COPR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.461",
+      "lastvol": 35859612,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS23141C012",
+      "reuters": "CRST.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "3.5",
+      "lastvol": 25602356,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60041C018",
+      "reuters": "CIEB.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "24.01",
+      "lastvol": 422864,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS42121C011",
+      "reuters": "DCCC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2025-08-10T00:00:00",
+      "lastcp": 10,
+      "lastvol": 5288250,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS370W1C013",
+      "reuters": "DTPP.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "313.3",
+      "lastvol": 127330,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS63031C016",
+      "reuters": "DEIN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-10T00:00:00",
+      "lastcp": "10.35",
+      "lastvol": 4,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30201C015",
+      "reuters": "SUGR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "55.24",
+      "lastvol": 60491,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65081C019",
+      "reuters": "DAPH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "98.8",
+      "lastvol": 297269,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS33321C018",
+      "reuters": "DSCW.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.73",
+      "lastvol": 10234100,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS74F71C015",
+      "reuters": "DGTZ.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.22",
+      "lastvol": 905252,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS743O1C013",
+      "reuters": "EFIH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "22.92",
+      "lastvol": 1192957,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS69101C011",
+      "reuters": "HRHO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "23.65",
+      "lastvol": 2797765,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS69491M015",
+      "reuters": "EGX30ETF.CA",
+      "schedule": "ETF",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "61.32",
+      "lastvol": 50202,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS14041C015",
+      "reuters": "NMIN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2008-03-12T00:00:00",
+      "lastcp": 10,
+      "lastvol": 4814815,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C6Q1C018",
+      "reuters": "KNGC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-04-08T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS5ACC1C014",
+      "reuters": "NFCI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-05-14T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3G0Z1C014",
+      "reuters": "SWDY.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "113.45",
+      "lastvol": 449808,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30351C018",
+      "reuters": "EDFM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "384.29",
+      "lastvol": 941,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS37091C013",
+      "reuters": "EAST.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "30.52",
+      "lastvol": 307338,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS305I1C011",
+      "reuters": "EFID.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "29.2",
+      "lastvol": 1703278,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3E181C010",
+      "reuters": "EGAL.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 350,
+      "lastvol": 45259,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS72FL1C016",
+      "reuters": "EEPM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-05-12T00:00:00",
+      "lastcp": 1,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS02211C018",
+      "reuters": "EPCO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "9.84",
+      "lastvol": 1174651,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS681D1C010",
+      "reuters": "EASB.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "7.24",
+      "lastvol": 457263,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38201C017",
+      "reuters": "EGCH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "13.98",
+      "lastvol": 9684718,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C9X1C016",
+      "reuters": "SIEG.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-04-09T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3D0A1C010",
+      "reuters": "EFAC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-04-08T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38381C017",
+      "reuters": "EFIC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "159.45",
+      "lastvol": 414943,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60182C010",
+      "reuters": "EGBE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.518",
+      "lastvol": 204720,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS739Z1C016",
+      "reuters": "MAAL.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "11.32",
+      "lastvol": 7107199,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38081C013",
+      "reuters": "PHAR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 107,
+      "lastvol": 828396,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3D061C015",
+      "reuters": "IRON.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "27.17",
+      "lastvol": 342968,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS78021C010",
+      "reuters": "MPRC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "38.3",
+      "lastvol": 362519,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65211C012",
+      "reuters": "AREH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.26",
+      "lastvol": 5623985,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS48022C015",
+      "reuters": "EGSA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-24T00:00:00",
+      "lastcp": 9,
+      "lastvol": 220,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS42051C010",
+      "reuters": "ETRS.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "10.35",
+      "lastvol": 601506,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70431C019",
+      "reuters": "EGTS.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "17.99",
+      "lastvol": 2322266,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65341C017",
+      "reuters": "EHDR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.55",
+      "lastvol": 9800595,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS69021C011",
+      "reuters": "AFDI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "51.5",
+      "lastvol": 97185,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS360A1C011",
+      "reuters": "EPPK.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-09T00:00:00",
+      "lastcp": "9.78",
+      "lastvol": 235214,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3G111C015",
+      "reuters": "EEII.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.16",
+      "lastvol": 4889624,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65771C015",
+      "reuters": "EALR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "343.82",
+      "lastvol": 10914,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C071C015",
+      "reuters": "ECAP.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "30.02",
+      "lastvol": 109255,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS69011C012",
+      "reuters": "KWIN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "84.14",
+      "lastvol": 81552,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65071C010",
+      "reuters": "ELKA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.51",
+      "lastvol": 5915081,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS651F1C014",
+      "reuters": "MMHC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-06-28T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70311C013",
+      "reuters": "EGOT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-05-14T00:00:00",
+      "lastcp": 100,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS33061C010",
+      "reuters": "KABO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "8.6",
+      "lastvol": 1235750,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS300L1C011",
+      "reuters": "ELNA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "35.22",
+      "lastvol": 3962,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65621C012",
+      "reuters": "ENHD.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-04-23T00:00:00",
+      "lastcp": 5,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65551C011",
+      "reuters": "OBRI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "26.61",
+      "lastvol": 291954,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS681I1C015",
+      "reuters": "EOSB.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.57",
+      "lastvol": 2766,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65091C018",
+      "reuters": "ELSH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "11.68",
+      "lastvol": 3085797,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70H02C014",
+      "reuters": "SPHT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-21T00:00:00",
+      "lastcp": "1.42",
+      "lastvol": 150,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS70R91C016",
+      "reuters": "ELWA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.63",
+      "lastvol": 301170,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38331C012",
+      "reuters": "NIPH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "306.01",
+      "lastvol": 175310,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3G231C011",
+      "reuters": "ELEC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.87",
+      "lastvol": 27959708,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS21531C016",
+      "reuters": "UEGC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.47",
+      "lastvol": 19738927,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS673Y1C015",
+      "reuters": "EMFD.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "12.79",
+      "lastvol": 6629831,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3F021C017",
+      "reuters": "ENGC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "39.73",
+      "lastvol": 231795,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS39022C016",
+      "reuters": "ENPI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-06-30T00:00:00",
+      "lastcp": "0.125",
+      "lastvol": 0,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS60241C014",
+      "reuters": "EXPA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "21.94",
+      "lastvol": 1698862,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38251C012",
+      "reuters": "ZEOT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "11.77",
+      "lastvol": 235638,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS385S1C012",
+      "reuters": "FERC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "74.01",
+      "lastvol": 79975,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60321C014",
+      "reuters": "FAIT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "44.23",
+      "lastvol": 70802,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60322C012",
+      "reuters": "FAITA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.985",
+      "lastvol": 21261,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS745L1C014",
+      "reuters": "FWRY.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "18.72",
+      "lastvol": 1949001,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3I0S1C019",
+      "reuters": "FCMD.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "7.47",
+      "lastvol": 13785368,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS673T1C012",
+      "reuters": "GBCO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 30,
+      "lastvol": 1653126,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS46051C016",
+      "reuters": "GMCI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.64",
+      "lastvol": 249827,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS213S1C010",
+      "reuters": "GPIM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.57",
+      "lastvol": 7473693,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS59U92C011",
+      "reuters": "GTEX.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.04",
+      "lastvol": 164907,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS3JM11C012",
+      "reuters": "GDWA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.671",
+      "lastvol": 37610551,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS01081C016",
+      "reuters": "AALR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "266.15",
+      "lastvol": 25402,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30441C017",
+      "reuters": "GSSC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "286.32",
+      "lastvol": 3568,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS51LQ1C018",
+      "reuters": "GEOS.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2025-08-13T00:00:00",
+      "lastcp": 1,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65461C013",
+      "reuters": "GIHD.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "71.46",
+      "lastvol": 360964,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS21541C015",
+      "reuters": "GGCC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.702",
+      "lastvol": 6240134,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38171C012",
+      "reuters": "BIOC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "238.37",
+      "lastvol": 61433,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS07DR1C012",
+      "reuters": "GGRN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.27",
+      "lastvol": 5890093,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70342C018",
+      "reuters": "GPPL.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-08T00:00:00",
+      "lastcp": "1.4",
+      "lastvol": 1000,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS32161C019",
+      "reuters": "GTWL.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "210.54",
+      "lastvol": 393691,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS540S1C014",
+      "reuters": "GOUR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "15.33",
+      "lastvol": 508630,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS69261C013",
+      "reuters": "GRCA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "36.41",
+      "lastvol": 247879,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS69921C012",
+      "reuters": "GROV.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2025-07-30T00:00:00",
+      "lastcp": 1,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS651B1C018",
+      "reuters": "CCRS.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.42",
+      "lastvol": 2391491,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65591C017",
+      "reuters": "HELI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "7.65",
+      "lastvol": 9672875,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60301C016",
+      "reuters": "HDBK.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "107.79",
+      "lastvol": 132987,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS512O1C012",
+      "reuters": "ISPH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "11.64",
+      "lastvol": 3696035,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS22171C010",
+      "reuters": "IEEC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.8",
+      "lastvol": 53324598,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS07061C012",
+      "reuters": "IFAP.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "19.9",
+      "lastvol": 330582,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS67191C014",
+      "reuters": "ICID.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "17.41",
+      "lastvol": 475028,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS520D1C015",
+      "reuters": "ICFC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "22.76",
+      "lastvol": 2637664,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS67001C015",
+      "reuters": "ICLE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-08T00:00:00",
+      "lastcp": "15.76",
+      "lastvol": 18,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS102S1C014",
+      "reuters": "ISMQ.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "8.2",
+      "lastvol": 1657807,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS214Q1C011",
+      "reuters": "IDRE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "47.15",
+      "lastvol": 169317,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS02021C011",
+      "reuters": "ISMA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "26.71",
+      "lastvol": 341731,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS01041C010",
+      "reuters": "INFI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "121.97",
+      "lastvol": 100345,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30901C010",
+      "reuters": "JUFO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "25.52",
+      "lastvol": 626980,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS07911C018",
+      "reuters": "KORA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 6,
+      "lastvol": 54759245,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38411C012",
+      "reuters": "KZPC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "13.53",
+      "lastvol": 932675,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C161C014",
+      "reuters": "LCSW.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 31,
+      "lastvol": 389630,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS07661C019",
+      "reuters": "LUTS.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.767",
+      "lastvol": 32389056,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS221V1C015",
+      "reuters": "MBEG.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "6.74",
+      "lastvol": 263103,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS75011C014",
+      "reuters": "MTIE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "8.1",
+      "lastvol": 2167275,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS59231C018",
+      "reuters": "HALN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-14T00:00:00",
+      "lastcp": "0.1",
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS7D971C011",
+      "reuters": "MCRO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.49",
+      "lastvol": 25427091,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65571C019",
+      "reuters": "MASR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "7.15",
+      "lastvol": 6819754,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS02091C014",
+      "reuters": "MPCO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.44",
+      "lastvol": 59654772,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS44012C010",
+      "reuters": "MOIL.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.707",
+      "lastvol": 42923,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS70P91C010",
+      "reuters": "MMAT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "4.7",
+      "lastvol": 603578,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C4L1C015",
+      "reuters": "MEPA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.7",
+      "lastvol": 5041730,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38351C010",
+      "reuters": "MPCI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "364.77",
+      "lastvol": 357581,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65441C015",
+      "reuters": "MENA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "6.44",
+      "lastvol": 95174,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30421C019",
+      "reuters": "WCDF.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "658.79",
+      "lastvol": 5022,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C001C012",
+      "reuters": "MEGM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2024-08-26T00:00:00",
+      "lastcp": "12.54",
+      "lastvol": 25118197,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30401C011",
+      "reuters": "CEFM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "132.9",
+      "lastvol": 15590,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS380G1C011",
+      "reuters": "MIPH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 766,
+      "lastvol": 9325,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C371C019",
+      "reuters": "MBSC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "323.39",
+      "lastvol": 92141,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C391C017",
+      "reuters": "MCQE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 196,
+      "lastvol": 91867,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38211C016",
+      "reuters": "MICH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "45.11",
+      "lastvol": 264987,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS53051C016",
+      "reuters": "MFSC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "47.85",
+      "lastvol": 99307,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS39061C014",
+      "reuters": "MFPC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 45,
+      "lastvol": 924369,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70081C012",
+      "reuters": "MHOT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "18.85",
+      "lastvol": 6658573,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS632D1C010",
+      "reuters": "MLIC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-03-09T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3D0C1C018",
+      "reuters": "ATQA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "12.32",
+      "lastvol": 5277636,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38421C011",
+      "reuters": "MOSC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "283.92",
+      "lastvol": 4091,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS79031C018",
+      "reuters": "MITR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2005-03-28T00:00:00",
+      "lastcp": 6,
+      "lastvol": 89,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS63041C015",
+      "reuters": "MOIN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "34.37",
+      "lastvol": 796371,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS69182C011",
+      "reuters": "NAHO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.131",
+      "lastvol": 81301,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS69191C012",
+      "reuters": "NARE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "17.36",
+      "lastvol": 630893,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS23111C015",
+      "reuters": "NCCW.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "6.65",
+      "lastvol": 3614374,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS735N2C012",
+      "reuters": "NDRL.CA.",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-05-06T00:00:00",
+      "lastcp": "4.69",
+      "lastvol": 100,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS65131C012",
+      "reuters": "NHPS.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "73.16",
+      "lastvol": 123988,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS370O1C013",
+      "reuters": "NAPR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "49.93",
+      "lastvol": 788927,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS39011C019",
+      "reuters": "EGAS.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 57,
+      "lastvol": 670145,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30361C017",
+      "reuters": "MILS.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "181.41",
+      "lastvol": 45419,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS52041C018",
+      "reuters": "NEDA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.57",
+      "lastvol": 251862,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS72011C017",
+      "reuters": "NINH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "19.42",
+      "lastvol": 598756,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS696S1C016",
+      "reuters": "OFH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.91",
+      "lastvol": 148746822,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS699Z1C014",
+      "reuters": "OCAP.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-05-19T00:00:00",
+      "lastcp": 1,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS67181C015",
+      "reuters": "ODIN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.48",
+      "lastvol": 3327837,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30AL1C012",
+      "reuters": "OLFI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "22.17",
+      "lastvol": 142275,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS380R1C018",
+      "reuters": "OCPH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "211.5",
+      "lastvol": 12550,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS95001C011",
+      "reuters": "ORAS.CA",
+      "schedule": "Foreign securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 809,
+      "lastvol": 48401,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70321C012",
+      "reuters": "ORHD.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "39.5",
+      "lastvol": 3021807,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS693V1C014",
+      "reuters": "OIH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.1",
+      "lastvol": 18571583,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS33041C012",
+      "reuters": "ORWE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "27.09",
+      "lastvol": 1618591,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS68181C014",
+      "reuters": "EBSC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.88",
+      "lastvol": 1308996,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS655L1C012",
+      "reuters": "PHDC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "13.1",
+      "lastvol": 12152007,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS36091C014",
+      "reuters": "SIMO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2014-03-03T00:00:00",
+      "lastcp": "9.21",
+      "lastvol": 2529,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3J7D2C015",
+      "reuters": "PMSC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-06-28T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS21FW1C015",
+      "reuters": "PRDC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 7,
+      "lastvol": 2168717,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS42101C013",
+      "reuters": "POCO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2008-04-07T00:00:00",
+      "lastcp": 5,
+      "lastvol": 64,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS72XL1C014",
+      "reuters": "PHGC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.081",
+      "lastvol": 127154416,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS691A1C011",
+      "reuters": "PRMH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "2.37",
+      "lastvol": 693554,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70331C011",
+      "reuters": "PHTV.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 346,
+      "lastvol": 4683,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS73541P048",
+      "reuters": "CCAPP.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2009-12-03T00:00:00",
+      "lastcp": 5,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS73541C012",
+      "reuters": "CCAP.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "6.8",
+      "lastvol": 86193386,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60081C014",
+      "reuters": "QNBE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "57.11",
+      "lastvol": 294421,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS36021C011",
+      "reuters": "RAKT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "22.08",
+      "lastvol": 8961,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS74191C015",
+      "reuters": "RACC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "9.09",
+      "lastvol": 503540,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS690C1C010",
+      "reuters": "RAYA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "6.4",
+      "lastvol": 16526042,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70271C019",
+      "reuters": "RTVC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "3.61",
+      "lastvol": 1104159,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70281C018",
+      "reuters": "ROTO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "39.81",
+      "lastvol": 635586,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3A221C018",
+      "reuters": "RUBX.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "16.28",
+      "lastvol": 4015189,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS382M1C011",
+      "reuters": "SIPC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "4.82",
+      "lastvol": 2725328,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS51191C012",
+      "reuters": "SMFR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "212.55",
+      "lastvol": 10837,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS67031C012",
+      "reuters": "SEIG.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "226.19",
+      "lastvol": 5908,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS67032C010",
+      "reuters": "SEIGA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2002-02-05T00:00:00",
+      "lastcp": "0.95",
+      "lastvol": 157,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS30291C016",
+      "reuters": "SNFC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "11.33",
+      "lastvol": 996463,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS70571C012",
+      "reuters": "SDTI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "86.05",
+      "lastvol": 1899415,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS380S1C017",
+      "reuters": "SKPC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "16.34",
+      "lastvol": 5670552,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C401C014",
+      "reuters": "SCEM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "81.08",
+      "lastvol": 1125197,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS103V1C018",
+      "reuters": "SINA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-04-23T00:00:00",
+      "lastcp": 15,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65851C015",
+      "reuters": "OCDI.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "27.72",
+      "lastvol": 739572,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60142C014",
+      "reuters": "SAIB.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-15T00:00:00",
+      "lastcp": "2.53",
+      "lastvol": 15,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS30411C010",
+      "reuters": "SCFM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "249.88",
+      "lastvol": 6048,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C351C011",
+      "reuters": "SVCE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "10.22",
+      "lastvol": 4236211,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS73BR1C013",
+      "reuters": "SPMD.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.384",
+      "lastvol": 34495294,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3E7F1C016",
+      "reuters": "YAYT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-04-23T00:00:00",
+      "lastcp": 10,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS740C1C010",
+      "reuters": "SCTS.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "570.68",
+      "lastvol": 1512,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS60231C015",
+      "reuters": "CANA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "46.46",
+      "lastvol": 799447,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS691S1C011",
+      "reuters": "TMGH.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "90.4",
+      "lastvol": 3490110,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS7D231C010",
+      "reuters": "TWSA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "6.84",
+      "lastvol": 571637,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS597R1C017",
+      "reuters": "TALM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "19.99",
+      "lastvol": 1145933,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS21EB1C011",
+      "reuters": "TANM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "6.68",
+      "lastvol": 2710606,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS490S1C014",
+      "reuters": "TAQA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "16.5",
+      "lastvol": 9010029,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS48031C016",
+      "reuters": "ETEL.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": 133,
+      "lastvol": 853066,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS381B1C015",
+      "reuters": "RMDA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "5.41",
+      "lastvol": 5975868,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3C151C015",
+      "reuters": "CERA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "1.22",
+      "lastvol": 91458051,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30221C013",
+      "reuters": "ADPC.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "3.52",
+      "lastvol": 6134467,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65861C014",
+      "reuters": "EGCN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-04-23T00:00:00",
+      "lastcp": 5,
+      "lastvol": 0,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS3E1Z2C016",
+      "reuters": "ELAB.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-06-28T00:00:00",
+      "lastcp": "0.1",
+      "lastvol": 0,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS729F1C012",
+      "reuters": "MOED.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.663",
+      "lastvol": 22222376,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS600M1C017",
+      "reuters": "UBEE.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "15.4",
+      "lastvol": 26359,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS79072C012",
+      "reuters": "TRTO.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.054",
+      "lastvol": 28646,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS67331C016",
+      "reuters": "TYCN.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "11.83",
+      "lastvol": 465793,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS505Z1C018",
+      "reuters": "VALU.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "10.59",
+      "lastvol": 496468,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS65061C011",
+      "reuters": "UNIT.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "17.04",
+      "lastvol": 99096,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS38161C013",
+      "reuters": "UNIP.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.335",
+      "lastvol": 27131821,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS30451C016",
+      "reuters": "UEFM.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "450.64",
+      "lastvol": 2417,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS69082C013",
+      "reuters": "VLMR.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "0.656",
+      "lastvol": 75024,
+      "curr": "US$"
+    },
+    {
+      "isin": "EGS69081C023",
+      "reuters": "VLMRA.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "29.02",
+      "lastvol": 1041596,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS01071C017",
+      "reuters": "WKOL.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "308.99",
+      "lastvol": 18025,
+      "curr": "L.E"
+    },
+    {
+      "isin": "EGS21171C011",
+      "reuters": "ZMID.CA",
+      "schedule": "Egyptian securities-Stocks",
+      "lasttradedate": "2026-09-27T00:00:00",
+      "lastcp": "7.94",
+      "lastvol": 23020709,
+      "curr": "L.E"
+    }
+  ]
+}

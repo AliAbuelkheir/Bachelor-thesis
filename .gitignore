@@ -50,3 +50,38 @@ skills-lock.json
 defense/slides/current/
 
 # PPO project ignored artifacts are managed by ranked-risk-model/.gitignore
+
+# Presentation decks and archived defense bundles
+*.pptx
+defense/final/
+defense/assets/realized-risk-ranking-motion/
+defense/assets/*Copy*
+
+# LaTeX sources and build output
+*.tex
+*.aux
+*.bbl
+*.blg
+*.lof
+*.lot
+*.out
+*.toc
+*.log
+*.synctex.gz
+*.eps
+thesis/Bachelor Thesis Template/
+thesis/Bachelor Thesis Template.zip
+
+# Personal submission paperwork and internal review logs
+thesis/Submission/
+thesis/docs/
+
+# AI coding-agent scaffolding
+.claude/
+.codex/
+.agents/
+.scratch/
+AGENTS.md
+**/AGENTS.md
+skills-lock.json
+docs/agents/

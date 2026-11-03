@@ -1,0 +1,28 @@
+[
+  {
+    "publish": "8000",
+    "actual_bindings": [
+      {
+        "HostIp": "0.0.0.0",
+        "HostPort": "61507"
+      },
+      {
+        "HostIp": "::",
+        "HostPort": "61507"
+      }
+    ],
+    "localhost_only": false,
+    "non_loopback_connection": true
+  },
+  {
+    "publish": "127.0.0.1::8000",
+    "actual_bindings": [
+      {
+        "HostIp": "127.0.0.1",
+        "HostPort": "61512"
+      }
+    ],
+    "localhost_only": true,
+    "non_loopback_connection": false
+  }
+]

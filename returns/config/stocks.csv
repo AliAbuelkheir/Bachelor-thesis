@@ -1,0 +1,102 @@
+isin,reuters_symbol,yahoo_symbol,company_name,in_egx70,in_egx100,as_of,enabled
+EGS38191C010,ABUK.CA,ABUK.CA,Abou Kir Fertilizers,False,True,2026-08-31,True
+EGS7D5P1C019,ACTF.CA,EGS7D5P1C019.CA,Act Financial,True,True,2026-08-31,True
+EGS60111C019,ADIB.CA,ADIB.CA,Abu Dhabi Islamic Bank- Egypt,False,True,2026-08-31,True
+EGS69021C011,AFDI.CA,AFDI.CA,El Ahli Investment and Development,True,True,2026-08-31,True
+EGS30471C014,AFMC.CA,AFMC.CA,Alexandria Flour Mills,True,True,2026-08-31,True
+EGS65R01C015,AIDC.CA,EGS65R01C015.CA,Arabia for Investment and Development,True,True,2026-08-31,True
+EGS21351C019,AIHC.CA,EGS21351C019.CA,Arabia Investments Holding,True,True,2026-08-31,True
+EGS42111C012,ALCN.CA,ALCN.CA,Alexandria Containers and goods,True,True,2026-08-31,True
+EGS675S1C011,AMER.CA,AMER.CA,Amer Group Holding,True,True,2026-08-31,True
+EGS67221C019,AMIA.CA,AMIA.CA,Arab Moltaka Investments Co,True,True,2026-08-31,True
+EGS380P1C010,AMOC.CA,AMOC.CA,Alexandria Mineral Oils Company,False,True,2026-08-31,True
+EGS694A1C018,ARAB.CA,ARAB.CA,Arab Developers Holding,True,True,2026-08-31,True
+EGS3C0O1C016,ARCC.CA,ARCC.CA,Arabian Cement Company,False,True,2026-08-31,True
+EGS10001C013,ASCM.CA,ASCM.CA,ASEC Company For Mining - ASCOM,True,True,2026-08-31,True
+EGS691L1C018,ASPI.CA,ASPI.CA,Aspire Capital Holding For Financial Investments,True,True,2026-08-31,True
+EGS676N1C015,ATLC.CA,ATLC.CA,Al Tawfeek Leasing Company-A.T.LEASE,True,True,2026-08-31,True
+EGS3D0C1C018,ATQA.CA,ATQA.CA,Misr National Steel - Ataqa,True,True,2026-08-31,True
+EGS38171C012,BIOC.CA,BIOC.CA,Glaxo Smith Kline,True,True,2026-08-31,True
+EGS691G1C015,BTFH.CA,BTFH.CA,Beltone Holding,False,True,2026-08-31,True
+EGS73541C012,CCAP.CA,CCAP.CA,QALAA For Financial Investments,False,True,2026-08-31,True
+EGS60041C018,CIEB.CA,CIEB.CA,Credit Agricole Egypt,True,True,2026-08-31,True
+EGS738I1C018,CNFN.CA,CNFN.CA,Contact Financial Holding,True,True,2026-08-31,True
+EGS60121C018,COMI.CA,COMI.CA,Commercial International Bank-Egypt (CIB),False,True,2026-08-31,True
+EGS30581C010,COSG.CA,COSG.CA,Cairo Oils & Soap,True,True,2026-08-31,True
+EGS44031C010,CSAG.CA,CSAG.CA,Canal Shipping Agencies,True,True,2026-08-31,True
+EGS65081C019,DAPH.CA,DAPH.CA,Development & Engineering Consultants,True,True,2026-08-31,True
+EGS33321C018,DSCW.CA,DSCW.CA,Dice Sport & Casual Wear,True,True,2026-08-31,True
+EGS37091C013,EAST.CA,EAST.CA,Eastern Company,False,True,2026-08-31,True
+EGS3C071C015,ECAP.CA,ECAP.CA,El Ezz Porcelain (Gemma),True,True,2026-08-31,True
+EGS305I1C011,EFID.CA,EFID.CA,Edita Food Industries S.A.E,False,True,2026-08-31,True
+EGS743O1C013,EFIH.CA,EFIH.CA,E-finance For Digital and Financial Investments,False,True,2026-08-31,True
+EGS3E181C010,EGAL.CA,EGAL.CA,Egypt Aluminum,False,True,2026-08-31,True
+EGS38201C017,EGCH.CA,EGCH.CA,Egyptian Chemical Industries (Kima),False,True,2026-08-31,True
+EGS70431C019,EGTS.CA,EGTS.CA,Egyptian for Tourism Resorts,True,True,2026-08-31,True
+EGS65341C017,EHDR.CA,EHDR.CA,Egyptians Housing Development & Reconstruction,True,True,2026-08-31,True
+EGS65091C018,ELSH.CA,ELSH.CA,El Shams Housing & Urbanization,True,True,2026-08-31,True
+EGS673Y1C015,EMFD.CA,EMFD.CA,Emaar Misr for Development,False,True,2026-08-31,True
+EGS3F021C017,ENGC.CA,ENGC.CA,Engineering Industries (ICON),True,True,2026-08-31,True
+EGS48031C016,ETEL.CA,ETEL.CA,Telecom Egypt,False,True,2026-08-31,True
+EGS42051C010,ETRS.CA,ETRS.CA,Egyptian Transport & Commercial Services Co. -EGYTRANS NOSCO,True,True,2026-08-31,True
+EGS60241C014,EXPA.CA,EXPA.CA,Export Development Bank of Egypt,True,True,2026-08-31,True
+EGS745L1C014,FWRY.CA,FWRY.CA,Fawry For Banking Technology And Electronic Payment,False,True,2026-08-31,True
+EGS673T1C012,GBCO.CA,GBCO.CA,GB Corp,False,True,2026-08-31,True
+EGS213S1C010,GPIM.CA,EGS213S1C010.CA,GPI For Urban Growth,True,True,2026-08-31,True
+EGS60301C016,HDBK.CA,HDBK.CA,Housing & Development Bank,True,True,2026-08-31,True
+EGS65591C017,HELI.CA,HELI.CA,Heliopolis Housing,False,True,2026-08-31,True
+EGS69101C011,HRHO.CA,HRHO.CA,EFG Holding,False,True,2026-08-31,True
+EGS520D1C015,ICFC.CA,ICFC.CA,International Company For Fertilizers & Chemicals,True,True,2026-08-31,True
+EGS214Q1C011,IDRE.CA,IDRE.CA,Ismailia Development and Real Estate Co,True,True,2026-08-31,True
+EGS22171C010,IEEC.CA,EGS22171C010.CA,Industrial & Engineering Projects,True,True,2026-08-31,True
+EGS07061C012,IFAP.CA,IFAP.CA,International Agricultural Products,True,True,2026-08-31,True
+EGS02021C011,ISMA.CA,ISMA.CA,Ismailia Misr Poultry,True,True,2026-08-31,True
+EGS102S1C014,ISMQ.CA,ISMQ.CA,Iron And Steel for Mines and Quarries,True,True,2026-08-31,True
+EGS512O1C012,ISPH.CA,ISPH.CA,Ibnsina Pharma,False,True,2026-08-31,True
+EGS30901C010,JUFO.CA,JUFO.CA,Juhayna Food Industries,False,True,2026-08-31,True
+EGS33061C010,KABO.CA,KABO.CA,El Nasr Clothes & Textiles (Kabo),True,True,2026-08-31,True
+EGS02291C010,KRDI.CA,EGS02291C010.CA,Al Khair River For Development Agricultural Investment&Envir,True,True,2026-08-31,True
+EGS3C161C014,LCSW.CA,LCSW.CA,Lecico Egypt,True,True,2026-08-31,True
+EGS65571C019,MASR.CA,MASR.CA,Madinet Masr For Housing and Development,True,True,2026-08-31,True
+EGS3C391C017,MCQE.CA,MCQE.CA,Misr Cement (Qena),False,True,2026-08-31,True
+EGS7D971C011,MCRO.CA,MCRO.CA,Macro Group Pharmaceuticals -Macro Capital,True,True,2026-08-31,True
+EGS3C4L1C015,MEPA.CA,MEPA.CA,Medical Packaging Company,True,True,2026-08-31,True
+EGS39061C014,MFPC.CA,MFPC.CA,Misr Fertilizers Production Company - Mopco,True,True,2026-08-31,True
+EGS729F1C012,MOED.CA,MOED.CA,The Egyptian Modern Education Systems,True,True,2026-08-31,True
+EGS38351C010,MPCI.CA,MPCI.CA,Memphis Pharmaceuticals,True,True,2026-08-31,True
+EGS02091C014,MPCO.CA,MPCO.CA,Mansourah Poultry,True,True,2026-08-31,True
+EGS78021C010,MPRC.CA,MPRC.CA,Egyptian Media Production City,True,True,2026-08-31,True
+EGS75011C014,MTIE.CA,MTIE.CA,MM Group For Industry And International Trade,True,True,2026-08-31,True
+EGS23111C015,NCCW.CA,NCCW.CA,Nasr Company for Civil Works,True,True,2026-08-31,True
+EGS38331C012,NIPH.CA,NIPH.CA,El-Nile Co. For Pharmaceuticals And Chemical Industries,True,True,2026-08-31,True
+EGS65551C011,OBRI.CA,OBRI.CA,El Obour Real Estate Investment,True,True,2026-08-31,True
+EGS65851C015,OCDI.CA,OCDI.CA,Six of October Development & Investment (SODIC),True,True,2026-08-31,True
+EGS696S1C016,OFH.CA,OFH.CA,O B  Financial Holding,True,True,2026-08-31,True
+EGS693V1C014,OIH.CA,OIH.CA,Orascom Investment Holding,False,True,2026-08-31,True
+EGS95001C011,ORAS.CA,ORAS.CA,Orascom Construction PLC,False,True,2026-08-31,True
+EGS70321C012,ORHD.CA,ORHD.CA,Orascom Development Egypt,False,True,2026-08-31,True
+EGS33041C012,ORWE.CA,ORWE.CA,Oriental Weavers,False,True,2026-08-31,True
+EGS38081C013,PHAR.CA,PHAR.CA,Egyptian International Pharmaceuticals (EIPICO),True,True,2026-08-31,True
+EGS655L1C012,PHDC.CA,PHDC.CA,Palm Hills Development Company,False,True,2026-08-31,True
+EGS02051C018,POUL.CA,POUL.CA,Cairo Poultry,True,True,2026-08-31,True
+EGS3C111C019,PRCL.CA,PRCL.CA,Ceramic & Porcelain,True,True,2026-08-31,True
+EGS74191C015,RACC.CA,RACC.CA,Raya Customer Experience,True,True,2026-08-31,True
+EGS690C1C010,RAYA.CA,RAYA.CA,Raya Holding For Financial Investments,False,True,2026-08-31,True
+EGS381B1C015,RMDA.CA,RMDA.CA,Tenth Of Ramadan Pharmaceutical Industries&Diagnostic-Rameda,False,True,2026-08-31,True
+EGS3C401C014,SCEM.CA,SCEM.CA,Sinai Cement,True,True,2026-08-31,True
+EGS70571C012,SDTI.CA,SDTI.CA,Sharm Dreams Co. for Tourism Investment,True,True,2026-08-31,True
+EGS382M1C011,SIPC.CA,SIPC.CA,Sabaa International Company for Pharmaceutical and Chemical,True,True,2026-08-31,True
+EGS380S1C017,SKPC.CA,SKPC.CA,Sidi Kerir Petrochemicals - SIDPEC,True,True,2026-08-31,True
+EGS3C351C011,SVCE.CA,SVCE.CA,South Valley Cement,True,True,2026-08-31,True
+EGS3G0Z1C014,SWDY.CA,SWDY.CA,ELSWEDY ELECTRIC,True,True,2026-08-31,True
+EGS597R1C017,TALM.CA,TALM.CA,Taaleem Management Services,True,True,2026-08-31,True
+EGS21EB1C011,TANM.CA,EGS21EB1C011.CA,Tanmiya for Real Estate Investment,True,True,2026-08-31,True
+EGS490S1C014,TAQA.CA,EGS490S1C014.CA,Taqa Arabia,True,True,2026-08-31,True
+EGS691S1C011,TMGH.CA,TMGH.CA,T M G Holding,False,True,2026-08-31,True
+EGS21531C016,UEGC.CA,UEGC.CA,Elsaeed Contracting& Real Estate Investment Company SCCD,True,True,2026-08-31,True
+EGS38161C013,UNIP.CA,UNIP.CA,Universal For Paper and Packaging Materials (Unipack,True,True,2026-08-31,True
+EGS505Z1C018,VALU.CA,EGS505Z1C018.CA,U Consumer Finance,True,True,2026-08-31,True
+EGS69082C013,VLMR.CA,VLMR.CA,Valmore Holding,False,True,2026-08-31,True
+EGS69081C023,VLMRA.CA,VLMRA.CA,Valmore Holding-EGP,False,True,2026-08-31,True
+EGS38251C012,ZEOT.CA,ZEOT.CA,Extracted Oils,True,True,2026-08-31,True
+EGS21171C011,ZMID.CA,ZMID.CA,Zahraa Maadi Investment & Development,True,True,2026-08-31,True

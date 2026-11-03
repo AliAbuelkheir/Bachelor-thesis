@@ -1,0 +1,6 @@
+fastapi>=0.115,<0.122
+uvicorn[standard]>=0.30,<0.39
+pandas>=2.2,<3.0
+yfinance>=0.2.54,<1.0
+pytest>=8,<9
+httpx>=0.28,<1.0

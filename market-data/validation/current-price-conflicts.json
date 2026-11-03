@@ -1,0 +1,64 @@
+[
+  {
+    "symbol": "ORAS.CA",
+    "official_history": [
+      {
+        "trade_date": "2026-09-27",
+        "close": "809",
+        "source": "egx",
+        "source_symbol": "EGS95001C011",
+        "open": null,
+        "high": null,
+        "low": null,
+        "adjusted_close": null,
+        "volume": 48401
+      }
+    ],
+    "database": {
+      "isin": "EGS95001C011",
+      "trade_date": "2026-09-27",
+      "open": "71.05000305175781",
+      "high": "71.05000305175781",
+      "low": "71.05000305175781",
+      "close": "71.05000305175781",
+      "adjusted_close": "71.05000305175781",
+      "volume": 0,
+      "currency": "EGP",
+      "source": "yahoo",
+      "source_symbol": "ORAS.CA",
+      "has_ohlc": true,
+      "fetched_at": "2026-09-28 11:18:59.171652+00:00"
+    }
+  },
+  {
+    "symbol": "POUL.CA",
+    "official_history": [
+      {
+        "trade_date": "2026-09-27",
+        "close": "9.53",
+        "source": "egx",
+        "source_symbol": "EGS02051C018",
+        "open": null,
+        "high": null,
+        "low": null,
+        "adjusted_close": null,
+        "volume": 15368162
+      }
+    ],
+    "database": {
+      "isin": "EGS02051C018",
+      "trade_date": "2026-09-27",
+      "open": "38.20000076293945",
+      "high": "38.20000076293945",
+      "low": "38.20000076293945",
+      "close": "38.20000076293945",
+      "adjusted_close": "38.20000076293945",
+      "volume": 0,
+      "currency": "EGP",
+      "source": "yahoo",
+      "source_symbol": "POUL.CA",
+      "has_ohlc": true,
+      "fetched_at": "2026-09-28 11:19:22.307206+00:00"
+    }
+  }
+]

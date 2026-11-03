@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!requirements.txt
+!sources.py
+!store.py
+!fetch.py

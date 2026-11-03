@@ -1,0 +1,8 @@
+{
+  "name": "egx-market-data",
+  "private": true,
+  "description": "Pinned CLI for this isolated local Supabase instance",
+  "devDependencies": {
+    "supabase": "2.117.0"
+  }
+}

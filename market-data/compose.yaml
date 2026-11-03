@@ -1,0 +1,20 @@
+name: egx-market-data-agent
+
+services:
+  data-agent:
+    build: .
+    environment:
+      # Supabase CLI's public local-development credentials on this project's network.
+      DATABASE_URL: postgresql://postgres:postgres@supabase_db_egx-market-data:5432/postgres
+    networks: [supabase]
+    init: true
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 512m
+
+networks:
+  supabase:
+    external: true
+    name: egx-market-data
